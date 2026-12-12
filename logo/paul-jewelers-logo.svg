@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 48" role="img" aria-label="Paul Jewelers">
+  <g fill="none" stroke="#3b1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 8.6V44"/>
+    <path d="M17.84 14.12A10 10 0 1 0 30.16 14.12"/>
+    <path d="M17 8.6 20.2 3.8h7.6l3.2 4.8-7 7.6z" fill="#3b1230" fill-opacity=".14"/>
+    <path d="M17 8.6h14M22.4 3.8 24 8.6l1.6-4.8M24 8.6v7.4"/>
+  </g>
+  <text x="50" y="31" fill="#3b1230" font-family="'Libre Caslon Display',Georgia,serif" font-weight="400" font-size="25" letter-spacing="0">Paul Jewelers</text>
+</svg>
